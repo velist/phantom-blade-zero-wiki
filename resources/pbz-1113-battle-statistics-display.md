@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1113-battle-statistics-display
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 战斗数据面板（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1113-battle-statistics-display)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1113-battle-statistics-display)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 战斗中显示自己的血量、怒气、状态剩余时间与武器切换冷却，也显示 Boss 血量、怒气与短时间内被削掉的血量。 作者 alone03125MenNa，界面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: alone03125MenNa
 - 授权: 已获授权
 - 发布日期: 2026-11-12
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1113)
 - 标签: 界面

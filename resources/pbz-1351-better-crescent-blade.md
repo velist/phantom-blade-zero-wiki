@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1351-better-crescent-blade
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 更豪的偃月刀（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1351-better-crescent-blade)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1351-better-crescent-blade)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 围绕魂的偃月刀重做三套战斗反馈：温酒青龙斩专属处决、蓝光与红光反击投技、青龙光刃横斩，均带专属运镜、音效和命中特效。只增强动作与反馈，不改武器模型、剧情或存档。 作者 0oorange，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: 0oorange
 - 授权: 已获授权
 - 发布日期: 2026-11-19
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1351)
 - 标签: 玩法

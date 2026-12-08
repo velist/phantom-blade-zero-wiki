@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-107-fov-camera-distance-and-clean-image-pbzvisualtweaks
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 视野、镜头距离与干净画面（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-107-fov-camera-distance-and-clean-image-pbzvisualtweaks)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-107-fov-camera-distance-and-clean-image-pbzvisualtweaks)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 可调 40–130 视野、镜头距离与高度、锁定缩放与居中镜头，并单独开关暗角、动态模糊、泛光、镜头光晕与雾效。 作者 Sleepy3812，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Sleepy3812
 - 授权: 已获授权
 - 发布日期: 2026-10-30
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/107)
 - 标签: 画面 / 视角

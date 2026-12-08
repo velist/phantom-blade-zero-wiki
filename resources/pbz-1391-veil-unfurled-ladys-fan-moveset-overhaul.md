@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1391-veil-unfurled-ladys-fan-moveset-overhaul
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 夫人扇：符印连段扩展（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1391-veil-unfurled-ladys-fan-moveset-overhaul)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1391-veil-unfurled-ladys-fan-moveset-overhaul)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 保留夫人扇原有的火、冰、雷符印系统，增加直接进入指定连段的快捷入口，并可选择消耗最新或最旧的一对符印进行部分爆发，爆发消耗也能调低。不加新动作，每项改动都能在 Mods Menu 中单独开关。 作者 byakuwu，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: byakuwu
 - 授权: 已获授权
 - 发布日期: 2026-11-20
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-21
 - 信息来源: [Nexus Mods（2026-11-21 核对）](https://www.nexusmods.com/phantombladezero/mods/1391)
 - 标签: 玩法

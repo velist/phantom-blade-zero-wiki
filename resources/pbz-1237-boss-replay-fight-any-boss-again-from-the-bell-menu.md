@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1237-boss-replay-fight-any-boss-again-from-the-bell-menu
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # Boss 再战（铃铛菜单）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1237-boss-replay-fight-any-boss-again-from-the-bell-menu)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1237-boss-replay-fight-any-boss-again-from-the-bell-menu)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 在任意铃铛菜单新增「再战 Boss」入口，75 个 Boss 都能在原本的场景重打，可选难度、支持手柄、二阶段过场带字幕，失败可直接重试；不推进剧情、不给奖励、不写存档。 作者 Xxorisuuu，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Xxorisuuu
 - 授权: 已获授权
 - 发布日期: 2026-11-15
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1237)
 - 标签: 玩法

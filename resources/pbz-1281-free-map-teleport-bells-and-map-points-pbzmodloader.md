@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1281-free-map-teleport-bells-and-map-points-pbzmodloader
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 免费地图传送（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1281-free-map-teleport-bells-and-map-points-pbzmodloader)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1281-free-map-teleport-bells-and-map-points-pbzmodloader)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 打开地图即可免费传送到已激活的铃铛，不消耗旅行符；也能用鼠标或手柄选地图点位，跨地图会经目标附近已激活的铃铛中转。需 PBZModLoader 1.0.4。 作者 wyfxs6，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: wyfxs6
 - 授权: 已获授权
 - 发布日期: 2026-11-17
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1281)
 - 标签: 玩法

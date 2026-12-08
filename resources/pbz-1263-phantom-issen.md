@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1263-phantom-issen
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 一闪系统（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1263-phantom-issen)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1263-phantom-issen)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 给黑魔伤加一套「一闪」玩法：完美格挡、完美闪避或敌人攻击即将命中时按普攻即可瞬间反击，命中前再按可接连锁一闪，最后自动接终结技「魔浪滔天」。需 ModMenu 与 PBZ Mod Loader。 作者 Maxiye，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Maxiye
 - 授权: 已获授权
 - 发布日期: 2026-11-16
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1263)
 - 标签: 玩法

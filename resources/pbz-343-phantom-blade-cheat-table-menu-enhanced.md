@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-343-phantom-blade-cheat-table-menu-enhanced
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 影之刃零作弊表（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-343-phantom-blade-cheat-table-menu-enhanced)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-343-phantom-blade-cheat-table-menu-enhanced)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 提供无敌、无煞气消耗、物品生成、ESP、残尘编辑、自动弹反与格挡、地图去雾、无限消耗品、潜行与伤害倍率等功能。 作者 Fedskay，综合类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Fedskay
 - 授权: 已获授权
 - 发布日期: 2026-11-01
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/343)
 - 标签: 综合

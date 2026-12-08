@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-61-free-teleport-and-travel-anywhere-pbztravelanywhere
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 随处快速传送（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-61-free-teleport-and-travel-anywhere-pbztravelanywhere)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-61-free-teleport-and-travel-anywhere-pbztravelanywhere)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 从地图直接传送到任何已敲响的钟，不必走到钟旁，也不需要穿行符；Boss 战与剧情场景仍会阻止传送。 作者 Sleepy3812，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Sleepy3812
 - 授权: 已获授权
 - 发布日期: 2026-10-29
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/61)
 - 标签: 玩法 / 传送 / 便利

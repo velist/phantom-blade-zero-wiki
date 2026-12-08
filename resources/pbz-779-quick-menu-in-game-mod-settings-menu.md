@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-779-quick-menu-in-game-mod-settings-menu
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 快速菜单：游戏内模组设置（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-779-quick-menu-in-game-mod-settings-menu)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-779-quick-menu-in-game-mod-settings-menu)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 按 Insert 或 L3+R3 打开模组设置，实时看数值、执行操作，支持键鼠与手柄。 作者 ms920104，界面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: ms920104
 - 授权: 已获授权
 - 发布日期: 2026-11-07
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/779)
 - 标签: 界面

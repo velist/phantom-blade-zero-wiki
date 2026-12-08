@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1352-space-marine-in-phantom-blade-zero
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 星际战士外观（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1352-space-marine-in-phantom-blade-zero)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1352-space-marine-in-phantom-blade-zero)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 把魂的默认外观替换成《战锤 40K》星际战士，保留原有动作与战斗系统。进游戏按 F8 切换外观；更新前先移走旧版文件。 作者 MilkDragonTeam，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: MilkDragonTeam
 - 授权: 已获授权
 - 发布日期: 2026-11-19
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1352)
 - 标签: 角色

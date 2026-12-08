@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-539-shared-executions-by-weapon-category
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 按武器类别共享处决（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-539-shared-executions-by-weapon-category)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-539-shared-executions-by-weapon-category)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 单手、双手重武器与双持武器分别共享同类处决动作，增加变化并保留原触发条件，无需 UE4SS。 作者 zheyitian1254，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: zheyitian1254
 - 授权: 已获授权
 - 发布日期: 2026-11-05
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/539)
 - 标签: 玩法

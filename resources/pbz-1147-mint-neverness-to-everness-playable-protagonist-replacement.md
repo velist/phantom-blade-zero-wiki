@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1147-mint-neverness-to-everness-playable-protagonist-replacement
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 薄荷（无限暖暖）替换主角（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1147-mint-neverness-to-everness-playable-protagonist-replacement)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1147-mint-neverness-to-everness-playable-protagonist-replacement)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 把主角换成《无限暖暖》的薄荷，无需安装器，把三个文件放进 mods 即可。 作者 graydovee，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: graydovee
 - 授权: 已获授权
 - 发布日期: 2026-11-13
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1147)
 - 标签: 角色

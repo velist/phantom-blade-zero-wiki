@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1236-godspeed-arts-5-new-combat-skills
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 神速武技（五种新战技）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1236-godspeed-arts-5-new-combat-skills)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1236-godspeed-arts-5-new-combat-skills)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 新增天罚、斩风、十重、瞬狱与闪光五种武技：轮盘装备、按住蓄力松开释放，带闪电、火焰、高速位移与电影感镜头，繁体中文界面。需 UE4SS。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,7 +22,7 @@ updated: "2026-11-21"
 - 作者: ShutoYabuta
 - 授权: 已获授权
 - 发布日期: 2026-11-16
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-09
 - 信息来源: [Nexus Mods（2026-11-09 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/1236)
 - 标签: 玩法 / Nexus 已隔离

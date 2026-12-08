@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-130-pbz-gameplay-tweaker-requires-ue4ss
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 玩法调节器（需 UE4SS）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-130-pbz-gameplay-tweaker-requires-ue4ss)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-130-pbz-gameplay-tweaker-requires-ue4ss)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 可自定义生命、资源、伤害、移速、防御、自动闪避、自动弹反、自动拾取、跳跃、处决、召唤与换武器，支持保存配置。 作者 DaMoWang710，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: DaMoWang710
 - 授权: 已获授权
 - 发布日期: 2026-10-30
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/130)
 - 标签: 玩法

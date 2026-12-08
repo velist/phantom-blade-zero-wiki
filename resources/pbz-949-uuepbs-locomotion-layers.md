@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-949-uuepbs-locomotion-layers
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # UUEPBS 动作分层骨骼偏移（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-949-uuepbs-locomotion-layers)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-949-uuepbs-locomotion-layers)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 在 UUEPBS 全局体型滑条之上，再按动作组（空手、单刀、双刀、大刀 × 待机/行走/奔跑/冲刺）单独调骨骼偏移。 作者 SWYiCC，动作类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: SWYiCC
 - 授权: 已获授权
 - 发布日期: 2026-11-09
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/949)
 - 标签: 动作

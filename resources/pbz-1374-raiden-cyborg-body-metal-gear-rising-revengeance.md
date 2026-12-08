@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1374-raiden-cyborg-body-metal-gear-rising-revengeance
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 雷电生化躯体（潜龙谍影崛起）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1374-raiden-cyborg-body-metal-gear-rising-revengeance)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1374-raiden-cyborg-body-metal-gear-rising-revengeance)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 把《潜龙谍影：崛起》雷电的生化躯体作为可穿戴外观加入游戏，含装甲、头部、面罩、头发与脸部，使用独立衣柜栏位，不替换原有服装。可切换发色、隐藏部分部件，并带复活后的姿势修正。标准版与背负高周波刀版可同时安装。 作者 PrettyEveMods，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: PrettyEveMods
 - 授权: 已获授权
 - 发布日期: 2026-11-20
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-21
 - 信息来源: [Nexus Mods（2026-11-21 核对）](https://www.nexusmods.com/phantombladezero/mods/1374)
 - 标签: 角色

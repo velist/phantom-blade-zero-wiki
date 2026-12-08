@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1026-hardcore-challenge-path-of-the-master-ninja-full-campaign
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 终极挑战：忍者大师之路（全流程）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1026-hardcore-challenge-path-of-the-master-ninja-full-campaign)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1026-hardcore-challenge-path-of-the-master-ninja-full-campaign)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 把整条主线改成《忍者龙剑传 2》大师忍者难度风格，在原有遭遇上动态叠加大量敌人。 作者 DaMadKillah，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: DaMadKillah
 - 授权: 已获授权
 - 发布日期: 2026-11-10
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1026)
 - 标签: 玩法

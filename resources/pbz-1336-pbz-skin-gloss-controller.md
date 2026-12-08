@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1336-pbz-skin-gloss-controller
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 皮肤光泽调节（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1336-pbz-skin-gloss-controller)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1336-pbz-skin-gloss-controller)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 实时调整角色皮肤的粗糙度与高光，让皮肤从自然微光到明显油亮之间变化。效果独立于下雨和湿润系统，不永久修改角色原始材质；主要通过游戏内 Mods Menu 的滑杆调节。 作者 Asakiii，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Asakiii
 - 授权: 已获授权
 - 发布日期: 2026-11-18
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1336)
 - 标签: 画面

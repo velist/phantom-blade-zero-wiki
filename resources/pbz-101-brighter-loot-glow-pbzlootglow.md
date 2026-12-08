@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-101-brighter-loot-glow-pbzlootglow
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 更亮的战利品光柱（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-101-brighter-loot-glow-pbzlootglow)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-101-brighter-loot-glow-pbzlootglow)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 让战利品、笔记与宝箱上的光柱更大更亮，暗处与 HDR 屏幕上更容易发现，默认 2 倍，可调到 5 倍。 作者 Sleepy3812，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Sleepy3812
 - 授权: 已获授权
 - 发布日期: 2026-10-30
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/101)
 - 标签: 画面 / 拾取

@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-35-a-interact-xbox-and-dualsense-controller-presets
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # A 键交互手柄预设（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-35-a-interact-xbox-and-dualsense-controller-presets)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-35-a-interact-xbox-and-dualsense-controller-presets)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 提供 A / Cross 交互的手柄预设，附 L3 冲刺方案与 Xbox、DualSense 原生 SAV 布局及可选 PS 图标。 作者 Sherkirito，综合类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Sherkirito
 - 授权: 已获授权
 - 发布日期: 2026-10-29
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/35)
 - 标签: 综合

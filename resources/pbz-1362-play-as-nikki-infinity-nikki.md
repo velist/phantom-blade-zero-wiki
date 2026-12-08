@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1362-play-as-nikki-infinity-nikki
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 扮演《无限暖暖》暖暖（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1362-play-as-nikki-infinity-nikki)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1362-play-as-nikki-infinity-nikki)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 把魂的模型替换成《无限暖暖》的暖暖，提供短裙原版与紫色长裙「熠熠舞曲」两套，只能二选一。裙摆和头发有次级物理摆动，动作从魂重定向并做过手部 IK；长裙战斗时穿模属于作者已知问题。 作者 Acceyuriko，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Acceyuriko
 - 授权: 已获授权
 - 发布日期: 2026-11-19
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1362)
 - 标签: 角色

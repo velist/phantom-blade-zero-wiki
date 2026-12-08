@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1142-hei-mo-shang-optimized
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 黑魔伤优化版（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1142-hei-mo-shang-optimized)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1142-hei-mo-shang-optimized)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 重做铸魂后黑魔伤的战斗循环：主动切入闪避、AAABB 追击、拼刀连段、魔气护体与四点杀气大招，附紧凑 HUD 与 17 项数值设置。 作者 Cui3537，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Cui3537
 - 授权: 已获授权
 - 发布日期: 2026-11-13
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1142)
 - 标签: 武器

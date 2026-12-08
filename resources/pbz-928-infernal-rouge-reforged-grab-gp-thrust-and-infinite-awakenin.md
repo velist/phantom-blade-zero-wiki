@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-928-infernal-rouge-reforged-grab-gp-thrust-and-infinite-awakenin
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 炼狱红莲重制：抓取 GP 与无限觉醒（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-928-infernal-rouge-reforged-grab-gp-thrust-and-infinite-awakenin)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-928-infernal-rouge-reforged-grab-gp-thrust-and-infinite-awakenin)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 为「炼狱红莲」增加完美蓝挡或红闪后按抓取键触发的抓取，另有玩家主动 GP 技能与无限时长觉醒。 作者 Hakua1，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Hakua1
 - 授权: 已获授权
 - 发布日期: 2026-11-09
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/928)
 - 标签: 玩法

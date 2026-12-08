@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1369-outpost-scarecrow-training-dummy
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 驿站稻草人训练靶（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1369-outpost-scarecrow-training-dummy)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1369-outpost-scarecrow-training-dummy)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 在驿站新增一个固定稻草人训练靶，受击范围贴合头部、躯干和横杆，方便练连段与测伤害。生命值和杀气默认各 10 万，可在 config.ini 调整；生命降到 1 时自动回满。 作者 lizhenghao99，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: lizhenghao99
 - 授权: 已获授权
 - 发布日期: 2026-11-20
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1369)
 - 标签: 玩法

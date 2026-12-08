@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1243-jianghu-call-to-arms-ultimate-summon-system
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-08"
 ---
 
 # 江湖召集令（召唤同伴与敌人）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1243-jianghu-call-to-arms-ultimate-summon-system)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1243-jianghu-call-to-arms-ultimate-summon-system)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
 
 F4 打开面板，可召唤 75 个 Boss、111 种普通/精英敌人和 16 个特殊 NPC，设为友方帮你打或设为敌方打你，支持同时召唤数百个单位并用数字键指挥。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,7 +22,7 @@ F4 打开面板，可召唤 75 个 Boss、111 种普通/精英敌人和 16 个�
 - 作者: INLER001
 - 授权: 已获授权
 - 发布日期: 2026-11-16
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-08
 - 最后核验: 2026-11-09
 - 信息来源: [Nexus Mods（2026-11-09 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/1243)
 - 标签: 玩法 / Nexus 已隔离
