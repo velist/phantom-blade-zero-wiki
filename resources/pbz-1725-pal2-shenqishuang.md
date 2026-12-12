@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1725-pal2-shenqishuang
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-12"
 ---
 
 # 沈欺霜（仙剑奇侠传二）外观替换（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1725-pal2-shenqishuang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1725-pal2-shenqishuang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-12。
 
 把成年魂替换为《仙剑奇侠传二》沈欺霜：默认原皮、仙侠手部与瓷肌材质，并带专属单手剑「冰清剑」；衣柜右侧可开关冰清剑，角色包与柳梦璃等自製外观可共存。 作者 VAN，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: VAN
 - 授权: 已获授权
 - 发布日期: 2026-12-02
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-12
 - 最后核验: 2026-12-06
 - 信息来源: [Nexus Mods（2026-12-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1725)
 - 标签: 角色 / 角色外观 / 仙剑奇侠传二 / 沈欺霜 / 冰清剑

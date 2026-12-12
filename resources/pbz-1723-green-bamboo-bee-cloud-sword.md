@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1723-green-bamboo-bee-cloud-sword
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 青竹蜂云剑（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1723-green-bamboo-bee-cloud-sword)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1723-green-bamboo-bee-cloud-sword)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 独立仙侠武器：4K 青竹剑模型、专属图标、青碧剑气与常驻辟邪金雷，配套完整招式、两段大招、1-30 级免费养成与原生调试面板。 作者 eelysiaaaaaaa，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: eelysiaaaaaaa
 - 授权: 已获授权
 - 发布日期: 2026-12-02
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-03
 - 信息来源: [Nexus Mods（2026-12-03 核对）](https://www.nexusmods.com/phantombladezero/mods/1723)
 - 标签: 武器 / 仙侠 / 青竹蜂云剑

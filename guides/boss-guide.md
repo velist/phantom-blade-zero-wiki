@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/boss-guide
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 影之刃零全 Boss 打法：36 个首领的位置与应对要点（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/boss-guide)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/boss-guide)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 按流程顺序整理《影之刃零》36 个 Boss 的位置、触发条件和核心打法，包含杀气与破防节奏、出血/人偶等克制关系，以及沫小葵、红衣女剑客、白赤练等容易漏掉的分支。资料源自公开攻略，本站重新整理。
 
@@ -17,7 +17,7 @@ updated: "2026-12-08"
 - 条目类型: 攻略
 - 分类: Boss
 - 难度: 进阶
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 信息来源: [游民星空《影之刃零》全 BOSS 打法指南（本站整理改写）](https://www.gamersky.com/handbook/202610/2235534.shtml)
 - 标签: Boss / 攻略 / 全流程
 

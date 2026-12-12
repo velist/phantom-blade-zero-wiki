@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1740-moyuan-legacy
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 魔渊传承：33 招独立武器（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1740-moyuan-legacy)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1740-moyuan-legacy)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 把魔渊的 33 个招式与派生做成魂可用的独立武器与架势，保留原作攻防节奏，可打出行云流水的连段。 作者 XIMCHUIBI，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: XIMCHUIBI
 - 授权: 已获授权
 - 发布日期: 2026-12-04
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-06
 - 信息来源: [Nexus Mods（2026-12-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1740)
 - 标签: 武器 / 魔渊 / 33 招 / 连段

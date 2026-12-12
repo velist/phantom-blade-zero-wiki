@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1860-zuoshang-all-native-moves-combo-and-boss-abilities
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 左殇全原生招式与 Boss 技能（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1860-zuoshang-all-native-moves-combo-and-boss-abilities)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1860-zuoshang-all-native-moves-combo-and-boss-abilities)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 把左殇的 39 个原生战斗动作、连段、技能和处决交给玩家使用，不只是换外观。 作者 Legolasalif，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: Legolasalif
 - 授权: 已获授权
 - 发布日期: 2026-12-07
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-08
 - 信息来源: [Nexus Mods（2026-12-08 核对）](https://www.nexusmods.com/phantombladezero/mods/1860)
 - 标签: 玩法 / 左殇 / Boss招式 / 角色替换 / UE4SS

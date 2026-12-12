@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1840-hanguang
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 含光剑替换灵蛇软剑（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1840-hanguang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1840-hanguang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 把灵蛇软剑的外观替换为《秦时明月》含光剑，保留原武器动作与数值。 作者 rogue1314520，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: rogue1314520
 - 授权: 已获授权
 - 发布日期: 2026-12-06
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-08
 - 信息来源: [Nexus Mods（2026-12-08 核对）](https://www.nexusmods.com/phantombladezero/mods/1840)
 - 标签: 武器 / 武器外观 / 含光剑 / 灵蛇软剑 / 秦时明月

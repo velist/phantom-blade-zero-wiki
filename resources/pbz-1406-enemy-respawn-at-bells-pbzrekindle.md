@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1406-enemy-respawn-at-bells-pbzrekindle
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 铃铛敌人重生（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1406-enemy-respawn-at-bells-pbzrekindle)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1406-enemy-respawn-at-bells-pbzrekindle)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 在铃铛休息或死亡后，让已击杀的普通敌人重新出现：可设为每次休息或每 N 次休息触发，也可让死亡时退回上次休息前的击杀。Boss、精英首领、召唤物、剧情和雾门敌人不会复活；可限制只重置小怪或包含精英，并设置安全距离。不修改存档。 作者 SLEEP，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: SLEEP
 - 授权: 已获授权
 - 发布日期: 2026-11-20
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-11-22
 - 信息来源: [Nexus Mods（2026-11-22 核对）](https://www.nexusmods.com/phantombladezero/mods/1406)
 - 标签: 玩法

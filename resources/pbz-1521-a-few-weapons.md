@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1521-a-few-weapons
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 炽刃·品红发光（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1521-a-few-weapons)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1521-a-few-weapons)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 炽刃外观：品红刀柄与刀身、发光刀尖，另有透明全刀版本；F3 开关火焰，F4 切换颜色。不能同时使用透明版。 作者 JrDndpG，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: JrDndpG
 - 授权: 已获授权
 - 发布日期: 2026-11-24
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-11-26
 - 信息来源: [Nexus Mods（2026-11-26 核对）](https://www.nexusmods.com/phantombladezero/mods/1521)
 - 标签: 武器 / 炽刃 / 外观

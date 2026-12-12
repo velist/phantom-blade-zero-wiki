@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1481-accessory-freedom-no-category-limits-no-ue4ss
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-12"
 ---
 
 # 饰品无类别限制（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1481-accessory-freedom-no-category-limits-no-ue4ss)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1481-accessory-freedom-no-category-limits-no-ue4ss)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-12。
 
 移除饰品每类最多 3 件的限制，即使只用 6 个槽位也能自由混搭同类饰品；可选 12 槽或 66 槽版本，66 槽版带一键全装/全卸。不需要 UE4SS 或额外框架。 作者 PRETTY EVE，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: PRETTY EVE
 - 授权: 已获授权
 - 发布日期: 2026-11-23
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-12
 - 最后核验: 2026-11-24
 - 信息来源: [Nexus Mods（2026-11-24 核对）](https://www.nexusmods.com/phantombladezero/mods/1481)
 - 标签: 玩法 / 饰品 / 装备 / 无限制

@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1315-freezing-chaos-chaos-form-default
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-12"
 ---
 
 # 冰封混沌默认使用混沌形态（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1315-freezing-chaos-chaos-form-default)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1315-freezing-chaos-chaos-form-default)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-12。
 
 冰封混沌出场不再默认钢形态，而是从混沌开始，依次切到冰霜、钢。招式和能力不变，也可设置战斗中收起武器多久后重置形态。 作者 Birdo，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: Birdo
 - 授权: 已获授权
 - 发布日期: 2026-11-18
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-12
 - 最后核验: 2026-11-19
 - 信息来源: [Nexus Mods（2026-11-19 核对）](https://www.nexusmods.com/phantombladezero/mods/1315)
 - 标签: 武器

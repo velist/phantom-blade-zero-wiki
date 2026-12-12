@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1825-ink-taskboard-native-hud-quest-tracker-ue4ss
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 水墨任务看板：原生 HUD 任务追踪（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1825-ink-taskboard-native-hud-quest-tracker-ue4ss)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1825-ink-taskboard-native-hud-quest-tracker-ue4ss)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 用游戏原生水墨材质做无硬框任务 HUD：首行固定追踪任务并展开实时步骤树，支持快捷键切换追踪、翻页查看全部任务、进战自动淡出，F8 可实时调整位置、宽度、透明度和字号。 作者 leoocandi，界面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: leoocandi
 - 授权: 已获授权
 - 发布日期: 2026-12-06
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-07
 - 信息来源: [Nexus Mods（2026-12-07 核对）](https://www.nexusmods.com/phantombladezero/mods/1825)
 - 标签: 界面 / 任务追踪 / 水墨 HUD / UE4SS

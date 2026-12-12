@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1695-pbz-lumen-and-shadows-remastered
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 光影重制：Lumen 与阴影增强（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1695-pbz-lumen-and-shadows-remastered)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1695-pbz-lumen-and-shadows-remastered)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 用 UE4SS 原生调整 Lumen 反射、天光阴影、曝光与白平衡，加深环境阴影、压回高光、提升金属与湿面反射；不需要 ReShade，按 F8 可随时对比原版。 作者 OhCato，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: OhCato
 - 授权: 已获授权
 - 发布日期: 2026-12-01
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-03
 - 信息来源: [Nexus Mods（2026-12-03 核对）](https://www.nexusmods.com/phantombladezero/mods/1695)
 - 标签: 画面 / 画质 / 光影 / Lumen

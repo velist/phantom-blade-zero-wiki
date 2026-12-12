@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1859-weapon-hotkeys-and-gear-sets-weapon-loadouts-pbzweaponloadou
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # 武器快捷键与配装组（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1859-weapon-hotkeys-and-gear-sets-weapon-loadouts-pbzweaponloadou)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1859-weapon-hotkeys-and-gear-sets-weapon-loadouts-pbzweaponloadou)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 把 4 把主武器、4 个影之武装和 3 套配装绑定到键盘/手柄按键，一键换武器或整套装备。 作者 SLEEP，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: SLEEP
 - 授权: 已获授权
 - 发布日期: 2026-12-07
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-08
 - 信息来源: [Nexus Mods（2026-12-08 核对）](https://www.nexusmods.com/phantombladezero/mods/1859)
 - 标签: 玩法 / 快捷键 / 配装 / 武器 / Mods Menu

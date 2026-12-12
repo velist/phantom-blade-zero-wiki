@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1769-pausewand-in-game-menu-for-phantom-blade-zero
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 
 # Pausewand 游戏内菜单（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1769-pausewand-in-game-menu-for-phantom-blade-zero)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1769-pausewand-in-game-menu-for-phantom-blade-zero)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
 
 一个离线游戏内菜单：无限生命/护盾/杀气、无敌、五倍伤害、武器满级、任意物品与饰品、随处铃铛菜单、全图鉴、184 种召唤物，以及宝箱/物品/铃铛标记；不改游戏文件、不联网。 作者 smad33，工具类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: smad33
 - 授权: 已获授权
 - 发布日期: 2026-12-03
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-10
 - 最后核验: 2026-12-05
 - 信息来源: [Nexus Mods（2026-12-05 核对）](https://www.nexusmods.com/phantombladezero/mods/1769)
 - 标签: 工具 / 修改器 / 游戏内菜单
