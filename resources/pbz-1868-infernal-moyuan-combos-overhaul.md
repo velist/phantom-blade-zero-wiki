@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1868-infernal-moyuan-combos-overhaul
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-10"
+updated: "2026-12-15"
 ---
 
 # 狱炎墨渊：墨渊 Boss 招式（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1868-infernal-moyuan-combos-overhaul)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1868-infernal-moyuan-combos-overhaul)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 让狱炎红剑可以使用墨渊的 9 个 Boss 招式，通过组合键触发；带霸体、无敌与削韧，伤害和煞气消耗可调，并能像 Boss 一样取消衔接。 作者 JPJAB25，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-10"
 - 作者: JPJAB25
 - 授权: 已获授权
 - 发布日期: 2026-12-08
-- 最后更新: 2026-12-10
+- 最后更新: 2026-12-15
 - 最后核验: 2026-12-09
 - 信息来源: [Nexus Mods（2026-12-09 核对）](https://www.nexusmods.com/phantombladezero/mods/1868)
 - 标签: 玩法 / 战斗扩展 / Boss 招式 / 狱炎红剑 / 墨渊

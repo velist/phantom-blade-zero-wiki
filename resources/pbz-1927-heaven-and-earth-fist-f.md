@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1927-heaven-and-earth-fist-f
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-10"
+updated: "2026-12-15"
 ---
 
 # 天地一拳（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1927-heaven-and-earth-fist-f)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1927-heaven-and-earth-fist-f)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 独立水墨风重拳武器模组：龙形墨影与漆黑气团两种重击形态，1 级即可蓄力重击，随等级成长；含男女魂适配、16 语言与专属「誅」字 Boss 击杀特效。 作者 LAUBA666，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-10"
 - 作者: LAUBA666
 - 授权: 已获授权
 - 发布日期: 2026-12-10
-- 最后更新: 2026-12-10
+- 最后更新: 2026-12-15
 - 最后核验: 2026-12-10
 - 信息来源: [Nexus Mods（2026-12-10 核对）](https://www.nexusmods.com/phantombladezero/mods/1927)
 - 标签: 玩法 / 武器 / 重拳 / 水墨 / 天地一拳

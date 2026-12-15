@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/wiki/huangxing
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-15"
 ---
 
 # 黄星（荒行子）· 昆仑叛离者与修罗难度自适应 AI（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/wiki/huangxing)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/wiki/huangxing)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 解析《影之刃零》代表性强敌「黄星（荒行子）」的门派背景、修罗（Hellwalker）最高难度下的格斗级自适应读招 AI 机制，以及社区高难挑战与 Boss 连战 MOD。
 
@@ -16,7 +16,7 @@ updated: "2026-12-08"
 - 规范页面 (canonical): https://yzrwiki.com/wiki/huangxing
 - 条目类型: Wiki
 - 词条类型: 敌人
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-15
 - 信息来源: 官方实机深度演示、IGN 报道与正式版机制整理
 - 标签: Boss / 官方演示 / 战斗
 - 别名: 黄星 / 荒行子 / Huang Xing / 修罗难度

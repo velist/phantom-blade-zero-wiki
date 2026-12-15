@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1642-fan-distance-revert
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-15"
 ---
 
 # 扇子距离回调：恢复补丁前判定（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1642-fan-distance-revert)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1642-fan-distance-revert)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 把补丁后被缩短的舞扇加成距离恢复到旧版，让扇类攻击与加成回到原来的范围手感。 作者 FIBRA6594，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: FIBRA6594
 - 授权: 已获授权
 - 发布日期: 2026-11-30
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-15
 - 最后核验: 2026-12-01
 - 信息来源: [Nexus Mods（2026-12-01 核对）](https://www.nexusmods.com/phantombladezero/mods/1642)
 - 标签: 玩法 / 舞扇 / 判定距离 / 回调

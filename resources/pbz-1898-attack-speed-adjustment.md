@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1898-attack-speed-adjustment
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-10"
+updated: "2026-12-15"
 ---
 
 # 攻击速度调整（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1898-attack-speed-adjustment)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1898-attack-speed-adjustment)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 可把主武器与影之武装的攻击速度调到 1～2 倍，支持同步或独立调节，随时恢复游戏原速；设置保存在 Mods Menu 的「攻击速度」页面。 作者 JerryLeung007，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-10"
 - 作者: JerryLeung007
 - 授权: 已获授权
 - 发布日期: 2026-12-09
-- 最后更新: 2026-12-10
+- 最后更新: 2026-12-15
 - 最后核验: 2026-12-10
 - 信息来源: [Nexus Mods（2026-12-10 核对）](https://www.nexusmods.com/phantombladezero/mods/1898)
 - 标签: 玩法 / 玩法调整 / 攻速 / 战斗 / Mods Menu

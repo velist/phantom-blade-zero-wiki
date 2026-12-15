@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1924-heimoshang-enhancement
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-10"
+updated: "2026-12-15"
 ---
 
 # 黑魔伤强化（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1924-heimoshang-enhancement)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-10。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1924-heimoshang-enhancement)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 强化黑魔伤：切换时获得「凝气于刃」增益，延长血脉觉醒，觉醒期间终结技不耗杀气；新增见切与登龙派生，可配置杀气削减、回血、回杀气，并加入杨戬「开」的语音。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,7 +22,7 @@ updated: "2026-12-10"
 - 作者: yunxunqiu
 - 授权: 已获授权
 - 发布日期: 2026-12-10
-- 最后更新: 2026-12-10
+- 最后更新: 2026-12-15
 - 最后核验: 2026-12-10
 - 信息来源: [Nexus Mods（2026-12-10 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/1924)
 - 标签: 武器 / Nexus 已隔离 / 玩法扩展 / 黑魔伤 / 见切

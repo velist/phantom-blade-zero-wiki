@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/combat-primer
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-15"
 ---
 
 # 影之刃零战斗系统详解：杀气破防、蓝红黑光应对与双武器轮换（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/combat-primer)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/combat-primer)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 详解《影之刃零》核心战斗循环：杀气条削减与破防处决机制、蓝光弹反/红光闪避/黑光清空杀气的应对法则、鬼步反击窗口、主副双武器切刀回气与影之武装搭配技巧。
 
@@ -17,7 +17,7 @@ updated: "2026-12-08"
 - 条目类型: 攻略
 - 分类: 战斗系统
 - 难度: 入门
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-15
 - 信息来源: [游戏正式版机制与全流程实战整理](https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/?cc=cn&l=schinese)
 - 标签: 战斗 / 武器 / 玩法 / 攻略
 

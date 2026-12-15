@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1703-kafkas-katana-from-honkai-star-rail-sanguine-and-infernal-ro
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-15"
 ---
 
 # 卡芙卡武士刀（崩坏：星穹铁道）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1703-kafkas-katana-from-honkai-star-rail-sanguine-and-infernal-ro)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1703-kafkas-katana-from-honkai-star-rail-sanguine-and-infernal-ro)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
 
 把「赤霄」及其魂炼形态「狱红」替换为《崩坏：星穹铁道》卡芙卡的弧形武士刀，含同色刀鞘；狱红形态刀锋带细红流光。 作者 ThatRedkat，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: ThatRedkat
 - 授权: 已获授权
 - 发布日期: 2026-12-02
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-15
 - 最后核验: 2026-12-03
 - 信息来源: [Nexus Mods（2026-12-03 核对）](https://www.nexusmods.com/phantombladezero/mods/1703)
 - 标签: 武器 / 武器外观 / 崩坏星穹铁道
