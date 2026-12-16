@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/save-location
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-16"
 ---
 
 # 影之刃零存档位置在哪？Steam 存档备份、导入替换与存档管理器指南（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/save-location)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/save-location)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-16。
 
 整理《影之刃零》PC/Steam 版存档文件夹路径（ProjectPBZ\Saved\SaveGames\Steam）、云存档冲突处理、100% 真结局与二周目存档导入步骤，以及自动备份工具推荐。
 
@@ -17,7 +17,7 @@ updated: "2026-12-08"
 - 条目类型: 攻略
 - 分类: 存档
 - 难度: 入门
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-16
 - 信息来源: [Steam 商品页与 Nexus 存档作者说明整理](https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/?cc=cn&l=schinese)
 - 标签: 存档 / 备份 / 二周目 / 工具
 

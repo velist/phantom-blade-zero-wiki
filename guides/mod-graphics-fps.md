@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/mod-graphics-fps
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 
 # 影之刃零画面帧率优化 MOD 推荐：抗卡顿提帧、去雾大视野 FOV 与 4K 高清材质（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/mod-graphics-fps)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/mod-graphics-fps)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-16。
 
 精选《影之刃零》PC 版画质净化与帧率稳帧必备 MOD：涵盖 UE5 终极抗卡顿 Engine 调优、高负载粒子雾气定向移除、40-130 大视野 FOV 与去暗角模糊、过场去景深、天气自由切换及 4K 角色材质包。
 
@@ -18,7 +18,7 @@ updated: "2026-12-15"
 - 分类: MOD 盘点
 - 难度: 入门
 - 发布日期: 2026-12-08
-- 最后更新: 2026-12-15
+- 最后更新: 2026-12-16
 - 信息来源: [Nexus Mods 画面分类与本站镜像库整理](https://www.nexusmods.com/games/phantombladezero/mods)
 - 标签: MOD / 画面 / 性能 / PC
 

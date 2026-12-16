@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1928-extra-enemies
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 
 # 额外敌人（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1928-extra-enemies)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1928-extra-enemies)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-16。
 
 让每个敌人旁边随机额外生成一个敌人（含 Boss），Boss 身边必定再生成一个 Boss，显著提高战斗密度与压力。 作者 GTASekiro，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-15"
 - 作者: GTASekiro
 - 授权: 已获授权
 - 发布日期: 2026-12-12
-- 最后更新: 2026-12-15
+- 最后更新: 2026-12-16
 - 最后核验: 2026-12-12
 - 信息来源: [Nexus Mods（2026-12-12 核对）](https://www.nexusmods.com/phantombladezero/mods/1928)
 - 标签: 玩法 / 难度 / 敌人 / 刷怪 / Boss

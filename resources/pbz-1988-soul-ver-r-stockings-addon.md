@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1988-soul-ver-r-stockings-addon
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 
 # Soul Ver.R 丝袜扩展（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1988-soul-ver-r-stockings-addon)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1988-soul-ver-r-stockings-addon)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-16。
 
 为 Soul Ver.R 外观增加可实时调节的丝袜：全腿连裤袜与过膝吊带袜两种款式，黑/酒红/奶白三色，15D/40D/80D/油亮四种质感，并可微调透明度与光泽。 作者 limbic7，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-15"
 - 作者: limbic7
 - 授权: 已获授权
 - 发布日期: 2026-12-13
-- 最后更新: 2026-12-15
+- 最后更新: 2026-12-16
 - 最后核验: 2026-12-14
 - 信息来源: [Nexus Mods（2026-12-14 核对）](https://www.nexusmods.com/phantombladezero/mods/1988)
 - 标签: 角色 / 角色外观 / Soul Ver.R / 丝袜 / 服装
