@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1346-health-bar-and-sha-chi-bar-scale
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-17"
 ---
 
 # 血条与杀气条缩放（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1346-health-bar-and-sha-chi-bar-scale)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1346-health-bar-and-sha-chi-bar-scale)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-17。
 
 分别调整玩家血条和杀气条的显示长度，不改变实际生命与杀气数值。默认血条 50%、杀气条 90%，可在 config.ini 中微调。 作者 lizhenghao99，界面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: lizhenghao99
 - 授权: 已获授权
 - 发布日期: 2026-11-19
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-17
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1346)
 - 标签: 界面

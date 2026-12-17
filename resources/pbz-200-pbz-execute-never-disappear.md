@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-200-pbz-execute-never-disappear
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-17"
 ---
 
 # 处决提示不消失（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-200-pbz-execute-never-disappear)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-200-pbz-execute-never-disappear)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-17。
 
 敌人可处决后提示会一直保留，直到你出手或敌人死亡，无需热键。 作者 raveniczero，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: raveniczero
 - 授权: 已获授权
 - 发布日期: 2026-10-31
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-17
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/200)
 - 标签: 玩法

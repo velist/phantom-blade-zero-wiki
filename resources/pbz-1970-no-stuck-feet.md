@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1970-no-stuck-feet
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2026-12-17"
 ---
 
 # 不再卡脚（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1970-no-stuck-feet)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1970-no-stuck-feet)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-17。
 
 把角色可跨台阶高度从 50cm 提高到 80cm、可行走坡度从 55° 放宽到 60°，并释放木板、岩石、花盆等低矮道具过大的隐形碰撞，避免走位时被卡住。 作者 FengYeLy，综合类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-15"
 - 作者: FengYeLy
 - 授权: 已获授权
 - 发布日期: 2026-12-12
-- 最后更新: 2026-12-15
+- 最后更新: 2026-12-17
 - 最后核验: 2026-12-12
 - 信息来源: [Nexus Mods（2026-12-12 核对）](https://www.nexusmods.com/phantombladezero/mods/1970)
 - 标签: 综合 / 移动优化 / 卡脚 / 碰撞 / 台阶

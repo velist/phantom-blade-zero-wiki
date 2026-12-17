@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1669-pbz-muxiaokui-cinematic-hair
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2026-12-17"
 ---
 
 # 沐小葵替换主角（高级发丝·高帧率）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1669-pbz-muxiaokui-cinematic-hair)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1669-pbz-muxiaokui-cinematic-hair)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-17。
 
 把主角魂替换为沐小葵，完整角色与皮肤替换，使用 strand 高级发丝并针对高帧率优化。 作者 Sychxse，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-15"
 - 作者: Sychxse
 - 授权: 已获授权
 - 发布日期: 2026-12-01
-- 最后更新: 2026-12-15
+- 最后更新: 2026-12-17
 - 最后核验: 2026-12-02
 - 信息来源: [Nexus Mods（2026-12-02 核对）](https://www.nexusmods.com/phantombladezero/mods/1669)
 - 标签: 角色 / 角色替换 / 沐小葵 / 发丝
