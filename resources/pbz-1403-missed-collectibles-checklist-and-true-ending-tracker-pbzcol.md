@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1403-missed-collectibles-checklist-and-true-ending-tracker-pbzcol
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-18"
 ---
 
 # 漏收集清单与真结局追踪（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1403-missed-collectibles-checklist-and-true-ending-tracker-pbzcol)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1403-missed-collectibles-checklist-and-true-ending-tracker-pbzcol)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-18。
 
 按地区显示还缺多少收集品，并用游戏自己的名称列出缺的是哪一个、在宝箱/掉落堆/敌人组还是事件里，以及最近的铃铛。还会统计游戏百分比漏掉的大宝箱和钥匙，并按存档进度提示真结局条件；只读存档，不写入。 作者 SLEEP，综合类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: SLEEP
 - 授权: 已获授权
 - 发布日期: 2026-11-20
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-18
 - 最后核验: 2026-11-22
 - 信息来源: [Nexus Mods（2026-11-22 核对）](https://www.nexusmods.com/phantombladezero/mods/1403)
 - 标签: 综合
