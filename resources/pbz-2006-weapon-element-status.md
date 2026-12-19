@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2006-weapon-element-status
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-17"
+updated: "2026-12-19"
 ---
 
 # 炽刃元素状态（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2006-weapon-element-status)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-17。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2006-weapon-element-status)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
 
 为炽刃与白影附加冰、雷、混沌火、普通火四种元素效果，每种可独立开关；命中、累积与伤害仍由游戏本体判定，不修改敌人属性。 作者 Acceyuriko，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-17"
 - 作者: Acceyuriko
 - 授权: 已获授权
 - 发布日期: 2026-12-14
-- 最后更新: 2026-12-17
+- 最后更新: 2026-12-19
 - 最后核验: 2026-12-14
 - 信息来源: [Nexus Mods（2026-12-14 核对）](https://www.nexusmods.com/phantombladezero/mods/2006)
 - 标签: 玩法 / 武器 / 炽刃 / 白影 / 元素

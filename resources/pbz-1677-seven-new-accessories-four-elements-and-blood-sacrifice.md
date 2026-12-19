@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1677-seven-new-accessories-four-elements-and-blood-sacrifice
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-19"
 ---
 
 # 七件新饰品：四象与血祭（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1677-seven-new-accessories-four-elements-and-blood-sacrifice)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1677-seven-new-accessories-four-elements-and-blood-sacrifice)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
 
 新增七件可装备饰品：轮换四象、攻击吸血，以及用生命或寿命换取战斗优势；游戏内文案为简体中文。 作者 1606982648，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: 1606982648
 - 授权: 已获授权
 - 发布日期: 2026-12-01
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-19
 - 最后核验: 2026-12-02
 - 信息来源: [Nexus Mods（2026-12-02 核对）](https://www.nexusmods.com/phantombladezero/mods/1677)
 - 标签: 玩法 / 饰品 / 装备 / 战斗

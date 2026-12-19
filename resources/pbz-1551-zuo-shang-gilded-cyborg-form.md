@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1551-zuo-shang-gilded-cyborg-form
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-19"
 ---
 
 # 左殇鎏金机械形态外观（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1551-zuo-shang-gilded-cyborg-form)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1551-zuo-shang-gilded-cyborg-form)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
 
 把左殇的鎏金机械形态做成魂可穿的外观：头发与披风会动，8 种披风颜色，过场里脸部可动。 作者 PrettyEveMods，角色类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: PrettyEveMods
 - 授权: 已获授权
 - 发布日期: 2026-11-26
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-19
 - 最后核验: 2026-11-27
 - 信息来源: [Nexus Mods（2026-11-27 核对）](https://www.nexusmods.com/phantombladezero/mods/1551)
 - 标签: 角色 / 外观 / 左殇

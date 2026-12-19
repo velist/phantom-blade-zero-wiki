@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1846-phantom-tweaks-as-reshade-addon-disable-depth-of-field-in-cu
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-17"
+updated: "2026-12-19"
 ---
 
 # 过场动画关闭景深（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1846-phantom-tweaks-as-reshade-addon-disable-depth-of-field-in-cu)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-17。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1846-phantom-tweaks-as-reshade-addon-disable-depth-of-field-in-cu)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
 
 在 Phantom Tweaks 已关闭游戏内景深的基础上，进一步关闭过场动画里的景深模糊。 作者 Bogo36，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-17"
 - 作者: Bogo36
 - 授权: 已获授权
 - 发布日期: 2026-12-07
-- 最后更新: 2026-12-17
+- 最后更新: 2026-12-19
 - 最后核验: 2026-12-08
 - 信息来源: [Nexus Mods（2026-12-08 核对）](https://www.nexusmods.com/phantombladezero/mods/1846)
 - 标签: 画面 / 景深 / 过场动画 / Phantom Tweaks

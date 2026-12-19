@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2049-dark-eclipse-jade-twin-rings-replacer
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-18"
+updated: "2026-12-19"
 ---
 
 # 黑蚀·玉双环环刃替换（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2049-dark-eclipse-jade-twin-rings-replacer)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-18。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2049-dark-eclipse-jade-twin-rings-replacer)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
 
 把玉双环替换为一对原创环刃：拉丝钛金属刀身、黑色缠柄，内缘带一道细青色弧光；包含左右手与投掷形态。 作者 FAreweyuu，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-18"
 - 作者: FAreweyuu
 - 授权: 已获授权
 - 发布日期: 2026-12-16
-- 最后更新: 2026-12-18
+- 最后更新: 2026-12-19
 - 最后核验: 2026-12-17
 - 信息来源: [Nexus Mods（2026-12-17 核对）](https://www.nexusmods.com/phantombladezero/mods/2049)
 - 标签: 武器 / 玉双环 / 黑蚀 / 环刃
