@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2064-replace-the-appearance-of-one-handed-weapons-with-heishang
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 # 单手武器统一替换为黑伤（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2064-replace-the-appearance-of-one-handed-weapons-with-heishang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2064-replace-the-appearance-of-one-handed-weapons-with-heishang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
 
 把所有单手武器的外观统一替换为「黑伤」，并在游戏中按 F3 显示或隐藏剑鞘。 作者 zdssgcdd114514，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-19"
 - 作者: zdssgcdd114514
 - 授权: 已获授权
 - 发布日期: 2026-12-18
-- 最后更新: 2026-12-19
+- 最后更新: 2026-12-20
 - 最后核验: 2026-12-19
 - 信息来源: [Nexus Mods（2026-12-19 核对）](https://www.nexusmods.com/phantombladezero/mods/2064)
 - 标签: 武器 / 黑伤 / 外观替换 / UE4SS

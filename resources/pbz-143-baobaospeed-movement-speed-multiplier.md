@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-143-baobaospeed-movement-speed-multiplier
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-20"
 ---
 
 # 移速倍率（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-143-baobaospeed-movement-speed-multiplier)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-143-baobaospeed-movement-speed-multiplier)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
 
 按 F8 在 1.0 / 1.5 / 2.0 / 2.5 倍移速间循环，右上角显示当前倍率并记住档位，不改游戏文件。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,9 +22,9 @@ updated: "2026-11-21"
 - 作者: 981984555
 - 授权: 已获授权
 - 发布日期: 2026-10-30
-- 最后更新: 2026-11-21
-- 最后核验: 2026-11-09
-- 信息来源: [Nexus Mods（2026-11-09 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/143)
+- 最后更新: 2026-12-20
+- 最后核验: 2026-12-20
+- 信息来源: [Nexus Mods（2026-12-20 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/143)
 - 标签: 综合 / Nexus 已隔离
 - 别名: BaobaoSpeed - Movement Speed Multiplier / 移速倍率
 

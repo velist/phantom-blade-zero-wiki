@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-613-armor-hero-boss-battle-bgm
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-20"
 ---
 
 # 铠甲勇士 Boss 战 BGM（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-613-armor-hero-boss-battle-bgm)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-613-armor-hero-boss-battle-bgm)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
 
 Boss 战开始时自动播放《铠甲勇士》战斗音乐，靠 Boss 血条识别，无需快捷键。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,9 +22,9 @@ Boss 战开始时自动播放《铠甲勇士》战斗音乐，靠 Boss 血条识
 - 作者: kingLAgta
 - 授权: 已获授权
 - 发布日期: 2026-11-06
-- 最后更新: 2026-11-21
-- 最后核验: 2026-11-09
-- 信息来源: [Nexus Mods（2026-11-09 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/613)
+- 最后更新: 2026-12-20
+- 最后核验: 2026-12-20
+- 信息来源: [Nexus Mods（2026-12-20 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/613)
 - 标签: 玩法 / Nexus 已隔离
 - 别名: Armor Hero Boss Battle BGM / 铠甲勇士 Boss 战 BGM
 

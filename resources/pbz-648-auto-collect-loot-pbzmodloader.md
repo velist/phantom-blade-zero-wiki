@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-648-auto-collect-loot-pbzmodloader
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-20"
 ---
 
 # 自动拾取（PBZModLoader）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-648-auto-collect-loot-pbzmodloader)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-648-auto-collect-loot-pbzmodloader)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
 
 自动拾取掉落物、安全宝箱与记忆花，游戏内菜单提供十项设置。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,9 +22,9 @@ updated: "2026-11-21"
 - 作者: yecheni
 - 授权: 已获授权
 - 发布日期: 2026-11-06
-- 最后更新: 2026-11-21
-- 最后核验: 2026-11-09
-- 信息来源: [Nexus Mods（2026-11-09 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/648)
+- 最后更新: 2026-12-20
+- 最后核验: 2026-12-20
+- 信息来源: [Nexus Mods（2026-12-20 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/648)
 - 标签: 玩法 / Nexus 已隔离
 - 别名: Auto Collect Loot - PBZModLoader / 自动拾取（PBZModLoader）
 

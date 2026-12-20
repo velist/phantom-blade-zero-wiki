@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1008-pbzcustomcue-custom-audio-cues-for-red-blue-black-flash-atta
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-20"
 ---
 
 # 红蓝黑光提示音（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1008-pbzcustomcue-custom-audio-cues-for-red-blue-black-flash-atta)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1008-pbzcustomcue-custom-audio-cues-for-red-blue-black-flash-atta)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
 
 敌人闪红、蓝、黑光的瞬间播放自定义提示音，可换成任意 WAV/MP3 或自己录音，用听觉辅助反应。 Nexus 原站已自动隔离该文件，本站暂时没有可验证的镜像包，因此不提供下载；保留作者原帖与条目信息。
 
@@ -22,9 +22,9 @@ updated: "2026-11-21"
 - 作者: youngyoutiao
 - 授权: 已获授权
 - 发布日期: 2026-11-10
-- 最后更新: 2026-11-21
-- 最后核验: 2026-11-09
-- 信息来源: [Nexus Mods（2026-11-09 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/1008)
+- 最后更新: 2026-12-20
+- 最后核验: 2026-12-20
+- 信息来源: [Nexus Mods（2026-12-20 核对；Nexus 原站已自动隔离该文件）](https://www.nexusmods.com/phantombladezero/mods/1008)
 - 标签: 工具 / Nexus 已隔离
 - 别名: PBZCustomCue - Custom Audio Cues for Red Blue Black Flash Attacks / 红蓝黑光提示音
 

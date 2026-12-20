@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/mod-essential-picks
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 # 影之刃零一周目必装实用 MOD 推荐：地图收集、自动拾取与护肝神装合集（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/mod-essential-picks)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-19。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/mod-essential-picks)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
 
 精选《影之刃零》PC 版网盘转存率最高的一周目开荒实用 MOD：涵盖地图全收集标记、水墨任务追踪、走近自动拾取、免费重铸退材料、万能钥匙与存档自动备份，不改剧情数值也能大幅省肝。
 
@@ -18,7 +18,7 @@ updated: "2026-12-19"
 - 分类: MOD 盘点
 - 难度: 入门
 - 发布日期: 2026-12-08
-- 最后更新: 2026-12-19
+- 最后更新: 2026-12-20
 - 信息来源: [Nexus Mods 热门条目与本站资源库整理](https://www.nexusmods.com/games/phantombladezero/mods)
 - 标签: MOD / 收集 / 便利 / 攻略
 
