@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1152-save-anywhere-manual-saves-and-quick-load
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-21"
 ---
 
 # 随处存档与快速读档（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1152-save-anywhere-manual-saves-and-quick-load)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1152-save-anywhere-manual-saves-and-quick-load)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-21。
 
 按 F6 在任意位置存档，读档回到原地而不是上一个铃铛；存档会出现在读档列表，Insert 快速读档，继续游戏取最新存档。 作者 BigChungu5，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: BigChungu5
 - 授权: 已获授权
 - 发布日期: 2026-11-13
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-21
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/1152)
 - 标签: 玩法
