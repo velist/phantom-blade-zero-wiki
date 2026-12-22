@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1691-qiuyuan-combat-moveset
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-22"
 ---
 
 # 仇远战斗动作套组（替换魂）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1691-qiuyuan-combat-moveset)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1691-qiuyuan-combat-moveset)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-22。
 
 把仇远的完整战斗动作移植到影之刃零：连招、战技、踏竹、大招、水墨刀光、语音与全武器动态伤害，按 F4 一键切换。 作者 XunFengAP，动作类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: XunFengAP
 - 授权: 已获授权
 - 发布日期: 2026-12-01
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-22
 - 最后核验: 2026-12-02
 - 信息来源: [Nexus Mods（2026-12-02 核对）](https://www.nexusmods.com/phantombladezero/mods/1691)
 - 标签: 动作 / 仇远 / 角色替换

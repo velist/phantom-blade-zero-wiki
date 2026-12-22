@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1350-infernal-rouge-heimoshang
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 # 黑魔伤：自动终结与凝气（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1350-infernal-rouge-heimoshang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1350-infernal-rouge-heimoshang)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-22。
 
 切换黑魔伤时获得「凝气于刃」；血脉觉醒默认延长到 20 秒；限时觉醒结束时若仍在战斗，会自动施放终结技，且不消耗杀气。可提前手动施放，时间可在 config.ini 调整。 作者 lizhenghao99，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-21"
 - 作者: lizhenghao99
 - 授权: 已获授权
 - 发布日期: 2026-11-19
-- 最后更新: 2026-12-21
+- 最后更新: 2026-12-22
 - 最后核验: 2026-11-20
 - 信息来源: [Nexus Mods（2026-11-20 核对）](https://www.nexusmods.com/phantombladezero/mods/1350)
 - 标签: 玩法

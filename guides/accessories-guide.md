@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/accessories-guide
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-16"
+updated: "2026-12-22"
 ---
 
 # 影之刃零全饰品：40 件效果与获取位置（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/accessories-guide)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-16。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/accessories-guide)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-22。
 
 按章节整理《影之刃零》40 件饰品的具体效果与获取方式，包含坚岩护腕、香薰药盒、静心小葫芦等容易错过的任务饰品，以及破盾符、避箭护符、辟火符这类针对性配装。
 
@@ -17,7 +17,7 @@ updated: "2026-12-16"
 - 条目类型: 攻略
 - 分类: 装备
 - 难度: 进阶
-- 最后更新: 2026-12-16
+- 最后更新: 2026-12-22
 - 信息来源: [游民星空《影之刃零》全饰品效果及获取攻略（本站整理改写）](https://www.gamersky.com/handbook/202610/2235557.shtml)
 - 标签: 饰品 / 配装 / 收集
 

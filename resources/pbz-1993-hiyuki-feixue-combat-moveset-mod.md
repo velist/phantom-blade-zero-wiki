@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1993-hiyuki-feixue-combat-moveset-mod
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2026-12-22"
 ---
 
 # 绯雪战斗动作（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1993-hiyuki-feixue-combat-moveset-mod)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1993-hiyuki-feixue-combat-moveset-mod)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-22。
 
 把《鸣潮》绯雪的双形态战斗带入影之刃零：完整普攻连段、蓄力重击、空中旋转下落、弹反追击、专属大招、冰霜特效与中文语音，并提供两套服装四种外观。 作者 XunFengAP，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-15"
 - 作者: XunFengAP
 - 授权: 已获授权
 - 发布日期: 2026-12-13
-- 最后更新: 2026-12-15
+- 最后更新: 2026-12-22
 - 最后核验: 2026-12-14
 - 信息来源: [Nexus Mods（2026-12-14 核对）](https://www.nexusmods.com/phantombladezero/mods/1993)
 - 标签: 玩法 / 玩法扩展 / 绯雪 / 鸣潮 / 双形态
