@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2070-bati-heimoshang-super-armor
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-20"
+updated: "2026-12-23"
 ---
 
 # 霸体黑魔伤：常驻霸体与战斗调节（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2070-bati-heimoshang-super-armor)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-20。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2070-bati-heimoshang-super-armor)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
 
 轻量战斗辅助 MOD：为黑伤/黑魔伤或全部武器提供最高级常驻霸体、常驻凝气于刃、异常状态免疫、命中立即破盾、混沌火与虚化命中支持，并可独立调节物理/元素承伤与敌方杀气倍率；所有选项均可在 Mods Menu 中配置。 作者 dyaa44，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-20"
 - 作者: dyaa44
 - 授权: 已获授权
 - 发布日期: 2026-12-18
-- 最后更新: 2026-12-20
+- 最后更新: 2026-12-23
 - 最后核验: 2026-12-20
 - 信息来源: [Nexus Mods（2026-12-20 核对）](https://www.nexusmods.com/phantombladezero/mods/2070)
 - 标签: 玩法 / 战斗 / 黑魔伤 / 霸体 / 辅助

@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-449-pbz-4k-texture-remaster-project
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-23"
 ---
 
 # 4K 材质重制计划（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-449-pbz-4k-texture-remaster-project)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-449-pbz-4k-texture-remaster-project)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
 
 用图像生成模型把游戏中 1024×1024 及以下的材质重制并放大到 4K，提升场景与服装细节。 作者 DeathTheReaper9，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: DeathTheReaper9
 - 授权: 已获授权
 - 发布日期: 2026-11-03
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-23
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/449)
 - 标签: 画面

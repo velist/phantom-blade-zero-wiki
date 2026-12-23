@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2097-elemental-overflow-baishan-stormswords-enhanced
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 
 # 白山风雷剑·风雷相生强化（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2097-elemental-overflow-baishan-stormswords-enhanced)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-22。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2097-elemental-overflow-baishan-stormswords-enhanced)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
 
 让白山风雷剑的风/雷槽可以溢出累积：满槽继续攻击会积攒额外槽，祝福结束后结转到下一轮；只有一把剑时也能加速另一把成型。切换武器或脱战不再清空槽、剑和剩余祝福时间，风剑/雷剑与风雷斩命中还会回血。 作者 jaggin1020，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-22"
 - 作者: jaggin1020
 - 授权: 已获授权
 - 发布日期: 2026-12-21
-- 最后更新: 2026-12-22
+- 最后更新: 2026-12-23
 - 最后核验: 2026-12-22
 - 信息来源: [Nexus Mods（2026-12-22 核对）](https://www.nexusmods.com/phantombladezero/mods/2097)
 - 标签: 玩法 / 武器 / 白山 / 风雷 / 强化

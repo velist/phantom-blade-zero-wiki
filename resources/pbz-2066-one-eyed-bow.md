@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2066-one-eyed-bow
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-21"
+updated: "2026-12-23"
 ---
 
 # 独眼弓强化：死光与滑步反击（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2066-one-eyed-bow)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2066-one-eyed-bow)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
 
 重做独眼弓玩法：普攻与蓄力射击改为按影之武装键释放死光、长按持续射击；防御＋影之武装可发动滑步反击，成功规避后死光伤害×4 并秒杀小怪；新增残血远程处决和「强弓」增益，最多 3 层、每层提高死光伤害 20%，满层额外回复暗源并获得满级神射之眼。 作者 MoodMonsoon，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-21"
 - 作者: MoodMonsoon
 - 授权: 已获授权
 - 发布日期: 2026-12-19
-- 最后更新: 2026-12-21
+- 最后更新: 2026-12-23
 - 最后核验: 2026-12-20
 - 信息来源: [Nexus Mods（2026-12-20 核对）](https://www.nexusmods.com/phantombladezero/mods/2066)
 - 标签: 武器 / 独眼弓 / 战斗 / 增益
