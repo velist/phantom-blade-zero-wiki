@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2086-custom-loading-screens
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 # 自定义加载画面画廊（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2086-custom-loading-screens)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-24。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2086-custom-loading-screens)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-25。
 
 把固定的加载画面替换为可自动轮换的图片画廊，内置多张《影之刃零》风格角色插画；支持 PNG/JPG，往指定文件夹增删图片即可自定义，保留原版加载提示，图库为空时自动回退原版画面。 作者 stormm2138，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-24"
 - 作者: stormm2138
 - 授权: 已获授权
 - 发布日期: 2026-12-20
-- 最后更新: 2026-12-24
+- 最后更新: 2026-12-25
 - 最后核验: 2026-12-21
 - 信息来源: [Nexus Mods（2026-12-21 核对）](https://www.nexusmods.com/phantombladezero/mods/2086)
 - 标签: 画面 / 界面 / 加载画面 / 美化 / 插画

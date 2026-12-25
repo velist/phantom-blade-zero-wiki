@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-591-pbz-mp-pvp-and-pvpve-multiplayer
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-23"
+updated: "2026-12-25"
 ---
 
 # 1v1 玩家对战（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-591-pbz-mp-pvp-and-pvpve-multiplayer)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-591-pbz-mp-pvp-and-pvpve-multiplayer)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-25。
 
 非官方 1v1 PvP：双方招式、武器与影之刃实时同步，自带大厅服务器，支持局域网/Tailscale，另有离线 AI 对战。 作者 shilover，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-23"
 - 作者: shilover
 - 授权: 已获授权
 - 发布日期: 2026-11-05
-- 最后更新: 2026-12-23
+- 最后更新: 2026-12-25
 - 最后核验: 2026-11-06
 - 信息来源: [GitHub Release（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/591)
 - 标签: 玩法
