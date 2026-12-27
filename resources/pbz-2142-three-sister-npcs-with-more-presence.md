@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2142-three-sister-npcs-with-more-presence
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-25"
+updated: "2026-12-27"
 ---
 
 # 升级界面三姐妹背景（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2142-three-sister-npcs-with-more-presence)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-25。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2142-three-sister-npcs-with-more-presence)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
 
 在武器升级、饰品升级和武器铸魂界面右侧分别显示压暗处理的三姐妹人物背景，并修复退出界面后的残留与人物不切换问题，可在模组菜单调节透明度。 作者 trevor1yh，界面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-25"
 - 作者: trevor1yh
 - 授权: 已获授权
 - 发布日期: 2026-12-24
-- 最后更新: 2026-12-25
+- 最后更新: 2026-12-27
 - 最后核验: 2026-12-25
 - 信息来源: [Nexus Mods（2026-12-25 核对）](https://www.nexusmods.com/phantombladezero/mods/2142)
 - 标签: 界面 / 背景 / 三姐妹 / 升级

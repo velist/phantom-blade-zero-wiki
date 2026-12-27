@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2134-pbzring
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-25"
+updated: "2026-12-27"
 ---
 
 # PBZRing：在法环中使用影之刃战斗（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2134-pbzring)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-25。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2134-pbzring)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
 
 同时运行《影之刃零》与《艾尔登法环》，把影之刃的主角动作、武器、弹反、闪避与战斗界面实时合成到法环中；仅支持离线单人和法环 1.17.2。 作者 carbonsunsu，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-25"
 - 作者: carbonsunsu
 - 授权: 已获授权
 - 发布日期: 2026-12-23
-- 最后更新: 2026-12-25
+- 最后更新: 2026-12-27
 - 最后核验: 2026-12-25
 - 信息来源: [Nexus Mods（2026-12-25 核对）](https://www.nexusmods.com/phantombladezero/mods/2134)
 - 标签: 玩法 / 工具 / 联动 / 艾尔登法环 / 战斗

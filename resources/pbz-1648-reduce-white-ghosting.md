@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1648-reduce-white-ghosting
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-08"
+updated: "2026-12-27"
 ---
 
 # 减少白色拖影（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1648-reduce-white-ghosting)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-08。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1648-reduce-white-ghosting)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
 
 降低自定义角色皮肤在转动镜头时出现的亮色拖影；作者提示部分贴图可能会频繁闪烁。 作者 cg87742467，画面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-08"
 - 作者: cg87742467
 - 授权: 已获授权
 - 发布日期: 2026-11-30
-- 最后更新: 2026-12-08
+- 最后更新: 2026-12-27
 - 最后核验: 2026-12-01
 - 信息来源: [Nexus Mods（2026-12-01 核对）](https://www.nexusmods.com/phantombladezero/mods/1648)
 - 标签: 画面 / 拖影 / Lumen

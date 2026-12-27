@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2131-blink-strike-shunsha
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-25"
+updated: "2026-12-27"
 ---
 
 # 瞬杀 Blink Strike 战斗扩展（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2131-blink-strike-shunsha)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-25。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2131-blink-strike-shunsha)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
 
 按 E 或自定义组合键瞬移到敌人身后，直接释放绝技、轻重连段收尾、切武器攻击或三段通用杀招；可连续触发，并支持时缓与跨高低差。 作者 dyaa44，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-25"
 - 作者: dyaa44
 - 授权: 已获授权
 - 发布日期: 2026-12-23
-- 最后更新: 2026-12-25
+- 最后更新: 2026-12-27
 - 最后核验: 2026-12-25
 - 信息来源: [Nexus Mods（2026-12-25 核对）](https://www.nexusmods.com/phantombladezero/mods/2131)
 - 标签: 玩法 / 战斗 / 技能 / 瞬移 / 连招
