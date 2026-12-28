@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/guides/mod-outfits-picks
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-27"
+updated: "2026-12-28"
 ---
 
 # 影之刃零角色与服装外观 MOD 合集：沐小葵、少年魂、自定义染色与联动时装（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/guides/mod-outfits-picks)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
+> 本页是[影之刃零资源站](https://yzrwiki.com/guides/mod-outfits-picks)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-28。
 
 盘点《影之刃零》网盘收藏与转存热度最高的角色外观及服装替换 MOD：包含 16 岁少年魂 14 色衣柜、112 色自定义衣帽染色、魔渊 Boss 装、沐小葵主角替换及仙剑/战双/咒术回战联动外观。
 
@@ -18,7 +18,7 @@ updated: "2026-12-27"
 - 分类: MOD 盘点
 - 难度: 入门
 - 发布日期: 2026-12-08
-- 最后更新: 2026-12-27
+- 最后更新: 2026-12-28
 - 信息来源: [Nexus Mods 角色分类与本站镜像库整理](https://www.nexusmods.com/games/phantombladezero/mods)
 - 标签: MOD / 角色 / 外观 / 下载
 
