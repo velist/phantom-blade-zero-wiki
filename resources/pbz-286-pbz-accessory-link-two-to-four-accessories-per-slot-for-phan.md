@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-286-pbz-accessory-link-two-to-four-accessories-per-slot-for-phan
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-11-21"
+updated: "2026-12-29"
 ---
 
 # 饰品链接（一槽多戴）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-286-pbz-accessory-link-two-to-four-accessories-per-slot-for-phan)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-11-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-286-pbz-accessory-link-two-to-four-accessories-per-slot-for-phan)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
 
 把两件饰品链接到一个槽位：佩戴 A 时 B 的效果也生效，按 B 自身精炼等级计算，最多 6 个槽位叠加 12 件饰品效果。 作者 Alabasca，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-11-21"
 - 作者: Alabasca
 - 授权: 已获授权
 - 发布日期: 2026-11-01
-- 最后更新: 2026-11-21
+- 最后更新: 2026-12-29
 - 最后核验: 2026-11-06
 - 信息来源: [Nexus Mods（2026-11-06 核对）](https://www.nexusmods.com/phantombladezero/mods/286)
 - 标签: 玩法

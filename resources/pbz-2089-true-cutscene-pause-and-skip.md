@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2089-true-cutscene-pause-and-skip
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 # 真·过场动画暂停与跳过（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2089-true-cutscene-pause-and-skip)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2089-true-cutscene-pause-and-skip)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
 
 以接近原生的方式暂停过场：字幕、章节字卡和音频同步停住，暂停时仍可正常操作 UI；支持 QTE 保护与手柄。按 Esc/Start 暂停，长按 Space/B 跳过。 作者 CloudforTree，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-27"
 - 作者: CloudforTree
 - 授权: 已获授权
 - 发布日期: 2026-12-20
-- 最后更新: 2026-12-27
+- 最后更新: 2026-12-29
 - 最后核验: 2026-12-21
 - 信息来源: [Nexus Mods（2026-12-21 核对）](https://www.nexusmods.com/phantombladezero/mods/2089)
 - 标签: 玩法 / 功能 / 过场动画 / 暂停 / 跳过

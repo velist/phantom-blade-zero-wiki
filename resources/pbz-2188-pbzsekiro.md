@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2188-pbzsekiro
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 # 只狼 × 影之刃战斗联动（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2188-pbzsekiro)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-27。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2188-pbzsekiro)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
 
 在《只狼》中使用影之刃零的战斗、忍杀、影之武装和药瓶，同时保留钩绳、游泳与坐佛；按 F10 开启或关闭实时同步。 作者 carbonsunsu，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-27"
 - 作者: carbonsunsu
 - 授权: 已获授权
 - 发布日期: 2026-12-26
-- 最后更新: 2026-12-27
+- 最后更新: 2026-12-29
 - 最后核验: 2026-12-26
 - 信息来源: [Nexus Mods（2026-12-26 核对）](https://www.nexusmods.com/phantombladezero/mods/2188)
 - 标签: 玩法 / 工具 / 联动 / 只狼 / 战斗

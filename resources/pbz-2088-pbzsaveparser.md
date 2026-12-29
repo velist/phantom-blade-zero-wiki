@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2088-pbzsaveparser
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-21"
+updated: "2026-12-29"
 ---
 
 # PBZSaveParser 存档与日志实时解析（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2088-pbzsaveparser)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-21。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2088-pbzsaveparser)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
 
 UE4SS 工具：把主存档与设置档实时读写为可直接编辑的 JSON，原版 .sav 仍可正常加载；配合 Mods Menu 可在原版「载入游戏」界面浏览实时/每小时/每日备份和外部导入存档，免重启试读或写入新手动槽，还能解析 ProjectPBZ.log 方便排障。 作者 CloudforTree，界面类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ UE4SS 工具：把主存档与设置档实时读写为可直接编辑的 JSON，
 - 作者: CloudforTree
 - 授权: 已获授权
 - 发布日期: 2026-12-20
-- 最后更新: 2026-12-21
+- 最后更新: 2026-12-29
 - 最后核验: 2026-12-21
 - 信息来源: [Nexus Mods（2026-12-21 核对）](https://www.nexusmods.com/phantombladezero/mods/2088)
 - 标签: 界面 / 工具 / 存档 / 备份 / 日志
