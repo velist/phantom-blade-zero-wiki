@@ -2,14 +2,14 @@
 canonical: https://yzrwiki.com/resources/pbz-2192-infernal-rouge-heimoshang-reforged-korean
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-29"
+updated: "2026-12-30"
 ---
 
 # 黑魔伤强化与平衡重构（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2192-infernal-rouge-heimoshang-reforged-korean)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2192-infernal-rouge-heimoshang-reforged-korean)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
 
-适度强化黑魔伤：换武器自动获得气刃增益，血脉觉醒常驻使所有攻击附带剑气；大招后 10 秒强化，并可再次按大招键释放影之刃。 作者 jungueni，武器类；本站提供迅雷网盘、百度网盘镜像与 Nexus 原帖。
+适度强化黑魔伤：换武器自动获得气刃增益，血脉觉醒常驻使所有攻击附带剑气；大招后 10 秒强化，并可再次按大招键释放影之刃。 作者 jungueni，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
 ## 关键事实
 
@@ -23,7 +23,7 @@ updated: "2026-12-29"
 - 作者: jungueni
 - 授权: 已获授权
 - 发布日期: 2026-12-26
-- 最后更新: 2026-12-29
+- 最后更新: 2026-12-30
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2192)
 - 标签: 武器 / 战斗 / 平衡 / 黑魔伤

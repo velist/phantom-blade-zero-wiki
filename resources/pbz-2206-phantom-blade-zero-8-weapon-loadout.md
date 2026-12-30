@@ -2,14 +2,14 @@
 canonical: https://yzrwiki.com/resources/pbz-2206-phantom-blade-zero-8-weapon-loadout
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-29"
+updated: "2026-12-30"
 ---
 
 # 八武器快捷轮盘与配装（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2206-phantom-blade-zero-8-weapon-loadout)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2206-phantom-blade-zero-8-weapon-loadout)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
 
-从已拥有的主武器中配置最多 8 个快捷槽位：长按切换武器键打开轮盘进行选择，轻按返回上一把；支持键鼠与兼容手柄，并可选用 Max Loadout 升至当前上限。 作者 KarimEssac，玩法类；本站提供迅雷网盘、百度网盘镜像与 Nexus 原帖。
+从已拥有的主武器中配置最多 8 个快捷槽位：长按切换武器键打开轮盘进行选择，轻按返回上一把；支持键鼠与兼容手柄，并可选用 Max Loadout 升至当前上限。 作者 KarimEssac，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
 ## 关键事实
 
@@ -23,7 +23,7 @@ updated: "2026-12-29"
 - 作者: KarimEssac
 - 授权: 已获授权
 - 发布日期: 2026-12-28
-- 最后更新: 2026-12-29
+- 最后更新: 2026-12-30
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2206)
 - 标签: 玩法 / 武器 / 快捷轮盘 / 界面

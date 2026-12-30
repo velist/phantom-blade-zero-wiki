@@ -2,14 +2,14 @@
 canonical: https://yzrwiki.com/resources/pbz-2212-weapon-tweaks-and-random-finishers
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-29"
+updated: "2026-12-30"
 ---
 
 # 武器微调与随机终结技（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2212-weapon-tweaks-and-random-finishers)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2212-weapon-tweaks-and-random-finishers)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
 
-为 11 类武器提供 26 项独立战斗微调开关和随机终结技选项，全部默认关闭；覆盖完美格挡、资源消耗、连段与状态延长等，可在 PBZModsMenu 中按需启用。 作者 cg87742467，玩法类；本站提供迅雷网盘、百度网盘镜像与 Nexus 原帖。
+为 11 类武器提供 26 项独立战斗微调开关和随机终结技选项，全部默认关闭；覆盖完美格挡、资源消耗、连段与状态延长等，可在 PBZModsMenu 中按需启用。 作者 cg87742467，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
 ## 关键事实
 
@@ -23,7 +23,7 @@ updated: "2026-12-29"
 - 作者: cg87742467
 - 授权: 已获授权
 - 发布日期: 2026-12-28
-- 最后更新: 2026-12-29
+- 最后更新: 2026-12-30
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2212)
 - 标签: 玩法 / 战斗 / 武器 / 微调

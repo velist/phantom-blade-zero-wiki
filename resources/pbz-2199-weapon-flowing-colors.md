@@ -2,14 +2,14 @@
 canonical: https://yzrwiki.com/resources/pbz-2199-weapon-flowing-colors
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-29"
+updated: "2026-12-30"
 ---
 
 # 乱莺剑等武器流光彩换色（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2199-weapon-flowing-colors)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2199-weapon-flowing-colors)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
 
-为乱莺剑、痴者残剑、破军和妖锯各提供 8 种流光配色；按 F9 独立选色，刀身流光、挥击拖尾、换刀闪光与技能特效同步变色。 作者 77yang，武器类；本站提供迅雷网盘、百度网盘镜像与 Nexus 原帖。
+为乱莺剑、痴者残剑、破军和妖锯各提供 8 种流光配色；按 F9 独立选色，刀身流光、挥击拖尾、换刀闪光与技能特效同步变色。 作者 77yang，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
 ## 关键事实
 
@@ -23,7 +23,7 @@ updated: "2026-12-29"
 - 作者: 77yang
 - 授权: 已获授权
 - 发布日期: 2026-12-27
-- 最后更新: 2026-12-29
+- 最后更新: 2026-12-30
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2199)
 - 标签: 武器 / 外观 / 换色 / 特效

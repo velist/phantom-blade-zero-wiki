@@ -2,14 +2,14 @@
 canonical: https://yzrwiki.com/resources/pbz-2205-bloodline-awakening
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-29"
+updated: "2026-12-30"
 ---
 
 # 黑魔伤·血脉觉醒连段扩展（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2205-bloodline-awakening)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-29。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2205-bloodline-awakening)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
 
-为黑魔伤扩展开关式连段与技能：新增多套连招、追击重置、低血量自动火柱、复活后范围爆发与特殊收招，并通过 F10 菜单启用。 作者 GTASekiro，玩法类；本站提供迅雷网盘、百度网盘镜像与 Nexus 原帖。
+为黑魔伤扩展开关式连段与技能：新增多套连招、追击重置、低血量自动火柱、复活后范围爆发与特殊收招，并通过 F10 菜单启用。 作者 GTASekiro，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
 ## 关键事实
 
@@ -23,7 +23,7 @@ updated: "2026-12-29"
 - 作者: GTASekiro
 - 授权: 已获授权
 - 发布日期: 2026-12-27
-- 最后更新: 2026-12-29
+- 最后更新: 2026-12-30
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2205)
 - 标签: 玩法 / 武器 / 战斗 / 连段 / 黑魔伤
