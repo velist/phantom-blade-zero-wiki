@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2207-pbzrainblood
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-30"
+updated: "2026-12-31"
 ---
 
 # 蜃楼 × 影之刃战斗联动（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2207-pbzrainblood)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2207-pbzrainblood)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
 
 在《雨血前传：蜃楼》中用影之刃主角代替魂作战，保留蜃楼关卡、敌人、跳跃与剧情，同时接入影之刃的攻击、格挡、闪避、影之武装、药瓶与战斗界面；按 F10 切换。 作者 carbonsunsu，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-30"
 - 作者: carbonsunsu
 - 授权: 已获授权
 - 发布日期: 2026-12-28
-- 最后更新: 2026-12-30
+- 最后更新: 2026-12-31
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2207)
 - 标签: 玩法 / 工具 / 联动 / 蜃楼 / 战斗

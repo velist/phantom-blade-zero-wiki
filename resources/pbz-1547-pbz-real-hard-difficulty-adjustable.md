@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1547-pbz-real-hard-difficulty-adjustable
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-23"
+updated: "2026-12-31"
 ---
 
 # 后期难度调整（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1547-pbz-real-hard-difficulty-adjustable)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1547-pbz-real-hard-difficulty-adjustable)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
 
 提高后期地图所有敌人的攻击倍率，缓解游戏后期难度骤降的问题。 作者 kwons，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-23"
 - 作者: kwons
 - 授权: 已获授权
 - 发布日期: 2026-11-26
-- 最后更新: 2026-12-23
+- 最后更新: 2026-12-31
 - 最后核验: 2026-11-27
 - 信息来源: [Nexus Mods（2026-11-27 核对）](https://www.nexusmods.com/phantombladezero/mods/1547)
 - 标签: 玩法 / 难度 / 敌人 / 后期

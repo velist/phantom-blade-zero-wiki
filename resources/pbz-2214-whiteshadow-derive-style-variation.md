@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2214-whiteshadow-derive-style-variation
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-30"
+updated: "2026-12-31"
 ---
 
 # 白影切武技：衍式变奏（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2214-whiteshadow-derive-style-variation)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2214-whiteshadow-derive-style-variation)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
 
 为白影新增主动切武技「衍式变奏」：按交互键消耗煞气发动，8 秒内轻击变为带霸体与强击退的幻影下劈；切武技规避伤害并冰冻敌人后，可免费释放不耗精纯煞气的五段「霜刃华尔兹」。 作者 never1717，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-30"
 - 作者: never1717
 - 授权: 已获授权
 - 发布日期: 2026-12-28
-- 最后更新: 2026-12-30
+- 最后更新: 2026-12-31
 - 最后核验: 2026-12-30
 - 信息来源: [Nexus Mods（2026-12-30 核对）](https://www.nexusmods.com/phantombladezero/mods/2214)
 - 标签: 武器 / 白影 / 玩法 / 连招

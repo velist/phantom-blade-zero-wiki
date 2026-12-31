@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2078-wanxiang-yanyue
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-23"
+updated: "2026-12-31"
 ---
 
 # 万象玑·偃月刀战斗拓展（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2078-wanxiang-yanyue)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-23。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2078-wanxiang-yanyue)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
 
 新增独立饰品「万象玑」，为青龙偃月刀扩展「得形」「附魂」双形态：可召唤幻影协同、释放刀气与终结技，并加入连段、投技、专属界面及多项可在模组菜单调整的强度选项。 作者 kekoumu，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-23"
 - 作者: kekoumu
 - 授权: 已获授权
 - 发布日期: 2026-12-21
-- 最后更新: 2026-12-23
+- 最后更新: 2026-12-31
 - 最后核验: 2026-12-23
 - 信息来源: [Nexus Mods（2026-12-23 核对）](https://www.nexusmods.com/phantombladezero/mods/2078)
 - 标签: 玩法 / 武器 / 战斗 / 偃月刀 / 技能

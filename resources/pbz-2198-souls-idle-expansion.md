@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2198-souls-idle-expansion
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-30"
+updated: "2026-12-31"
 ---
 
 # 魂待机动作扩展与自然眨眼（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2198-souls-idle-expansion)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-30。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2198-souls-idle-expansion)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
 
 为魂加入 4 种来自《鬼泣5》的随机待机动作，并加入自然眨眼与动作表情；完整版包含全部功能，保留所有原版待机动作。 作者 BionicCoffee，动作类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-30"
 - 作者: BionicCoffee
 - 授权: 已获授权
 - 发布日期: 2026-12-27
-- 最后更新: 2026-12-30
+- 最后更新: 2026-12-31
 - 最后核验: 2026-12-29
 - 信息来源: [Nexus Mods（2026-12-29 核对）](https://www.nexusmods.com/phantombladezero/mods/2198)
 - 标签: 动作 / 外观 / 待机 / 魂
