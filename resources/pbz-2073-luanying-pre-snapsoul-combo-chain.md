@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2073-luanying-pre-snapsoul-combo-chain
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-31"
+updated: "2027-01-01"
 ---
 
 # 乱影铸魂前普攻接杀气连招（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2073-luanying-pre-snapsoul-combo-chain)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2073-luanying-pre-snapsoul-combo-chain)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2027-01-01。
 
 把铸魂后乱影的普攻→杀气连招衔接动作（AB / AAB / AAAB）恢复为铸魂前动画，同时保留剑波特效；不改动杀气连招本身，也不修改游戏文件，关闭 MOD 即可还原。 作者 longminghui，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-31"
 - 作者: longminghui
 - 授权: 已获授权
 - 发布日期: 2026-12-19
-- 最后更新: 2026-12-31
+- 最后更新: 2027-01-01
 - 最后核验: 2026-12-20
 - 信息来源: [Nexus Mods（2026-12-20 核对）](https://www.nexusmods.com/phantombladezero/mods/2073)
 - 标签: 武器 / 连招 / 乱影 / UE4SS

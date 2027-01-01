@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2228-yakumo-weapons-8-weapons
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-31"
+updated: "2027-01-01"
 ---
 
 # 八云武器包（4 套六武器组合任选）（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2228-yakumo-weapons-8-weapons)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2228-yakumo-weapons-8-weapons)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2027-01-01。
 
 提供《忍者龙剑传4》八云的 6 把武器（赤红太刀、双刀、Dual Dark Dragon Blade、Magatsuhi、Yatousen、Solitaire），分 4 套配色组合任选一套；含自定义刀鞘、HUD 图标、菜单图与英文名称。 作者 PrettyEveMods，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-31"
 - 作者: PrettyEveMods
 - 授权: 已获授权
 - 发布日期: 2026-12-30
-- 最后更新: 2026-12-31
+- 最后更新: 2027-01-01
 - 最后核验: 2026-12-31
 - 信息来源: [Nexus Mods（2026-12-31 核对）](https://www.nexusmods.com/phantombladezero/mods/2228)
 - 标签: 武器 / 外观 / 八云 / 武器包

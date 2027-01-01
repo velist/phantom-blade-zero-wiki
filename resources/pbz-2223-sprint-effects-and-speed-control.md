@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-2223-sprint-effects-and-speed-control
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-31"
+updated: "2027-01-01"
 ---
 
 # 疾跑特效与速度调节（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2223-sprint-effects-and-speed-control)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-31。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-2223-sprint-effects-and-speed-control)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2027-01-01。
 
 按 F9 把疾跑速度调到 1–5 倍（0.1 步进），并可切换原版、血焰、紫焰或黑焰拖尾；不影响行走与慢跑，关闭即恢复原版。 作者 77yang，玩法类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-31"
 - 作者: 77yang
 - 授权: 已获授权
 - 发布日期: 2026-12-29
-- 最后更新: 2026-12-31
+- 最后更新: 2027-01-01
 - 最后核验: 2026-12-31
 - 信息来源: [Nexus Mods（2026-12-31 核对）](https://www.nexusmods.com/phantombladezero/mods/2223)
 - 标签: 玩法 / 疾跑 / 特效 / 速度 / 辅助
