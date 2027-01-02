@@ -2,12 +2,12 @@
 canonical: https://yzrwiki.com/resources/pbz-1867-blades-of-chaos-for-jueying-and-chain-hook
 source: 影之刃零资源站 (yzrwiki.com)
 mirror_type: fact-summary
-updated: "2026-12-15"
+updated: "2027-01-02"
 ---
 
 # 奎爷混沌之刃替换绝影双刀（文字镜像 · 正文见 yzrwiki.com）
 
-> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1867-blades-of-chaos-for-jueying-and-chain-hook)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2026-12-15。
+> 本页是[影之刃零资源站](https://yzrwiki.com/resources/pbz-1867-blades-of-chaos-for-jueying-and-chain-hook)对应页面的**事实摘要**，不含正文全文。完整内容与最新核验结果以站内页面为准，更新于 2027-01-02。
 
 把绝影的双刀替换为《战神》奎托斯的混沌之刃，包含模型、材质与匹配新武器的附魔发光特效。 作者 FAreweyuu，武器类；本站提供夸克网盘、迅雷网盘、百度网盘镜像与 Nexus 原帖。
 
@@ -23,7 +23,7 @@ updated: "2026-12-15"
 - 作者: FAreweyuu
 - 授权: 已获授权
 - 发布日期: 2026-12-08
-- 最后更新: 2026-12-15
+- 最后更新: 2027-01-02
 - 最后核验: 2026-12-09
 - 信息来源: [Nexus Mods（2026-12-09 核对）](https://www.nexusmods.com/phantombladezero/mods/1867)
 - 标签: 武器 / 武器外观 / 混沌之刃 / 绝影 / 战神
